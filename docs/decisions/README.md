@@ -15,6 +15,7 @@
 | [0004](0004-approval-and-model-scope.md) | 승인 대기 표시는 MVP에 두고, 앱에서의 승인·거절과 모델 이름 표시는 확장으로 미룬다 | 확정 | 2026-12-30 |
 | [0005](0005-graphic-spec-baseline.md) | 그래픽 규격의 출발점을 정한다 | 잠정 | 2026-12-30 |
 | [0006](0006-requirements-scope-decisions.md) | 요구사항 정의서의 "정해야 할 것" 17건을 정한다 | 확정 | 2026-12-30 |
+| [0007](0007-openspec-adoption.md) | 명세 도구로 OpenSpec을 도입한다 | 확정 | 2026-12-30 |
 
 ## 쓰는 방법
 
