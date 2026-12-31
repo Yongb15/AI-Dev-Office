@@ -156,7 +156,7 @@ Project Owner가 정했고 [의사결정 기록](decisions/README.md)에 남긴 
 | 요구사항의 뜻을 정한 17건 | 직원 등록은 Orca의 봇을 고르는 것이다. 업무는 GitHub의 Issue다. 프롬프트 설정(FR-003)은 확장으로 미룬다. 캐릭터는 자리에서 애니메이션만 한다. MVP는 Windows 11, 프로젝트 하나, 채팅 세션만 다룬다. 이력 보존, 에셋 제작 방법, 나머지 성능 목표는 뒤 단계에서 정한다. 같은 날 요구사항 정의서를 승인했고, 상태를 알 수 없는 채팅이 섞일 때는 아는 상태 가운데서 대표를 고르기로 했다. | 2026-12-30 | [0006](decisions/0006-requirements-scope-decisions.md) |
 | 명세 도구 | OpenSpec 2.5.0을 쓴다. 저장소에는 `openspec/`만 넣고 도구별 스킬 파일은 넣지 않는다. 명세의 위치와 형식은 OpenSpec의 것을 따른다. 쓰는 규칙은 `AGENTS.md`에 있다. | 2026-12-30 | [0007](decisions/0007-openspec-adoption.md) |
 | MVP 범위 | MVP 후보 13개를 모두 MVP로 확정하고 두 단계로 만든다. 1단계는 사무실과 상태 10개, 2단계는 GitHub의 업무 목록 3개다. 구현 시작의 승인은 아니다. | 2026-12-30 | [0008](decisions/0008-mvp-scope.md) |
-| 기술 스택과 화면의 기준 | Electron, React + TypeScript, Node.js, SQLite를 쓰고 사무실 그림은 Canvas 2D로 그린다. PixiJS, WebSocket, pnpm Workspaces는 MVP에 쓰지 않는다. 정수 배율은 실제 화면 픽셀 기준이고, 창 크기 1280×720은 창 안쪽 영역의 크기다. 성능 목표는 첫 구현 뒤에 재서 정한다. 구현 시작의 승인은 아니다. | 2026-12-31 | [0009](decisions/0009-tech-stack-and-display-baseline.md) |
+| 기술 스택과 화면의 기준 | Electron, React + TypeScript, Node.js, SQLite를 쓰고 사무실 그림은 Canvas 2D로 그린다. PixiJS, WebSocket, pnpm Workspaces는 MVP에 쓰지 않는다. 정수 배율은 실제 화면 픽셀 기준이고, 창 크기 1280×720은 창 안쪽 영역의 크기다. 메모리와 앱 전체 CPU의 목표는 첫 구현 뒤에 재서 정한다. 구현 시작의 승인은 아니다. | 2026-12-31 | [0009](decisions/0009-tech-stack-and-display-baseline.md) |
 
 ## 4. 이 문서의 근거
 
