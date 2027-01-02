@@ -17,6 +17,7 @@
 | [0006](0006-requirements-scope-decisions.md) | 요구사항 정의서의 "정해야 할 것" 17건을 정한다 | 확정 | 2026-12-30 |
 | [0007](0007-openspec-adoption.md) | 명세 도구로 OpenSpec을 도입한다 | 확정 | 2026-12-30 |
 | [0008](0008-mvp-scope.md) | MVP 범위를 13개로 확정하고 두 단계로 만든다 | 확정 | 2026-12-30 |
+| [0009](0009-tech-stack-and-display-baseline.md) | 기술 스택과 화면의 기준을 정한다 | 확정 | 2026-12-31 |
 
 ## 쓰는 방법
 
